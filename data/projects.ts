@@ -72,14 +72,12 @@ export const projects: Project[] = [
     note: '随 CLI Proxy API 一起迁移',
   },
   {
-    title: 'Unified Status',
-    description: '服务器、CPA 与 Kuma 聚合状态面板',
+    title: 'Status Page',
+    description: '各站点与服务可用性状态页（Uptime Kuma）',
     logo: '/logos/vscode_icon.svg',
-    link: 'https://status.117911.xyz',
-    slug: 'unified-status',
+    link: 'https://status.117911.xyz/',
+    slug: 'status-page',
     category: 'infrastructure',
-    status: 'maintenance',
-    note: 'Cloudflare Tunnel 掉线，待迁移',
   },
   {
     title: 'Uptime Kuma',
