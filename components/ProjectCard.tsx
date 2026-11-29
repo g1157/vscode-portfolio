@@ -20,13 +20,18 @@ const formatProjectHost = (link: string) => {
 
 const ProjectCard = ({ project }: ProjectCardProps) => {
   const category = projectCategoryMeta[project.category];
+  const status = project.status ?? 'live';
+  const statusLabel: Record<string, string> = {
+    maintenance: '维护中',
+    offline: '已下线',
+  };
 
   return (
     <a
       href={project.link}
       target="_blank"
       rel="noopener noreferrer"
-      className={styles.card}
+      className={`${styles.card} ${status !== 'live' ? styles.cardDown : ''}`}
     >
       <div className={styles.content}>
         <div className={styles.cardHeader}>
@@ -39,7 +44,18 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
               className={styles.logo}
             />
           </div>
-          <span className={styles.category}>{category.label}</span>
+          <div className={styles.headerTags}>
+            <span className={styles.category}>{category.label}</span>
+            {status !== 'live' && (
+              <span
+                className={`${styles.statusBadge} ${
+                  status === 'offline' ? styles.statusOffline : styles.statusMaintenance
+                }`}
+              >
+                {statusLabel[status] ?? status}
+              </span>
+            )}
+          </div>
         </div>
 
         <div className={styles.cardBody}>
@@ -48,6 +64,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             <VscLinkExternal className={styles.externalIcon} />
           </div>
           <p className={styles.description}>{project.description}</p>
+          {project.note && <p className={styles.note}>{project.note}</p>}
         </div>
 
         <div className={styles.cardFooter}>
@@ -55,7 +72,9 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             <VscGlobe className={styles.hostIcon} />
             {formatProjectHost(project.link)}
           </span>
-          <span className={styles.visitLabel}>Open site</span>
+          <span className={styles.visitLabel}>
+            {status === 'live' ? 'Open site' : '查看状态'}
+          </span>
         </div>
       </div>
     </a>

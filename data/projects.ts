@@ -47,9 +47,11 @@ export const projects: Project[] = [
     title: 'CLI Proxy API',
     description: 'API 代理服务入口',
     logo: '/logos/json_icon.svg',
-    link: 'https://api.117911.xyz',
+    link: 'https://cpa.117911.xyz',
     slug: 'cli-proxy-api',
     category: 'ai-services',
+    status: 'maintenance',
+    note: 'Render 实例 503，计划迁至自有服务器',
   },
   {
     title: 'SillyTavern',
@@ -58,6 +60,8 @@ export const projects: Project[] = [
     link: 'https://sillytavern.117911.xyz/',
     slug: 'sillytavern',
     category: 'ai-services',
+    status: 'maintenance',
+    note: 'Zeabur 服务已下线，待迁移',
   },
   {
     title: 'CPA Usage Stats',
@@ -66,6 +70,8 @@ export const projects: Project[] = [
     link: 'https://stats.117911.xyz',
     slug: 'cpa-usage-stats',
     category: 'infrastructure',
+    status: 'maintenance',
+    note: '随 CLI Proxy API 一起迁移',
   },
   {
     title: 'Unified Status',
@@ -74,6 +80,8 @@ export const projects: Project[] = [
     link: 'https://status.117911.xyz',
     slug: 'unified-status',
     category: 'infrastructure',
+    status: 'maintenance',
+    note: 'Cloudflare Tunnel 掉线，待迁移',
   },
   {
     title: 'Uptime Kuma',
@@ -82,6 +90,8 @@ export const projects: Project[] = [
     link: 'https://kuma.117911.xyz',
     slug: 'uptime-kuma',
     category: 'infrastructure',
+    status: 'maintenance',
+    note: 'Cloudflare Tunnel 掉线，待迁移',
   },
   {
     title: 'Cloudflare Temp Email',
@@ -98,6 +108,8 @@ export const projects: Project[] = [
     link: 'https://webdav.117911.xyz/',
     slug: 'webdav',
     category: 'infrastructure',
+    status: 'maintenance',
+    note: 'Zeabur 服务已下线，待迁移',
   },
   {
     title: 'Sink',
@@ -127,7 +139,7 @@ export const projects: Project[] = [
     title: 'LibreTV',
     description: '在线影视与动漫站点',
     logo: '/logos/html_icon.svg',
-    link: 'https://libretv-cx1.pages.dev/',
+    link: 'https://libretv.117911.xyz/',
     slug: 'libretv',
     category: 'content-media',
   },

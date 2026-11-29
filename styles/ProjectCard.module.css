@@ -66,6 +66,52 @@
   white-space: nowrap;
 }
 
+.cardDown {
+  opacity: 0.72;
+}
+
+.cardDown:hover {
+  opacity: 1;
+  border-color: rgba(255, 180, 80, 0.55);
+}
+
+.headerTags {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.statusMaintenance {
+  background: rgba(255, 176, 74, 0.14);
+  border: 1px solid rgba(255, 176, 74, 0.35);
+  color: #ffb44a;
+}
+
+.statusOffline {
+  background: rgba(255, 94, 94, 0.14);
+  border: 1px solid rgba(255, 94, 94, 0.35);
+  color: #ff7a7a;
+}
+
+.note {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.5);
+}
+
 .cardBody {
   display: flex;
   flex: 1;

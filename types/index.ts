@@ -16,6 +16,8 @@ export type ProjectCategory =
   | 'infrastructure'
   | 'content-media';
 
+export type ProjectStatus = 'live' | 'maintenance' | 'offline';
+
 export interface Project {
   title: string;
   description: string;
@@ -23,6 +25,10 @@ export interface Project {
   link: string;
   slug: string;
   category: ProjectCategory;
+  /** 默认视为 live；只有确实异常时才标注 */
+  status?: ProjectStatus;
+  /** 状态说明，例如“迁移中”“Render 休眠” */
+  note?: string;
 }
 
 export interface Repo {
