@@ -62,16 +62,6 @@ export const projects: Project[] = [
     category: 'ai-services',
   },
   {
-    title: 'CPA Usage Stats',
-    description: 'CLIProxyAPI 用量统计与请求日志',
-    logo: '/logos/json_icon.svg',
-    link: 'https://stats.117911.xyz',
-    slug: 'cpa-usage-stats',
-    category: 'infrastructure',
-    status: 'maintenance',
-    note: '随 CLI Proxy API 一起迁移',
-  },
-  {
     title: 'Status Page',
     description: '各站点与服务可用性状态页（Uptime Kuma）',
     logo: '/logos/vscode_icon.svg',
